@@ -2,11 +2,11 @@
 
 1. Install dependencies
     ```sh
-bun install
+    bun install
     ```
 2. Run dev server
     ```sh
-bun dev
+    bun dev
     ```
 3. Open http://localhost:3000
 4. Click the link and see that there's no navigation
